@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SVL Operator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>SVL Operator Panel</h1>
+
+<input id="name" placeholder="Name"><br>
+<textarea id="desc" placeholder="Description"></textarea><br>
+<input id="lat" placeholder="Latitude"><br>
+<input id="lng" placeholder="Longitude"><br>
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select><br>
+<input type="file" id="img"><br>
+<button onclick="submitTarget()">Submit Target</button>
+
+<h2>Targets</h2>
+<table id="tbl"></table>
+
+<script src="svl.js"></script>
+</body>
+</html>
